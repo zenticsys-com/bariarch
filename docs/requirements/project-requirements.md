@@ -6,9 +6,9 @@ BariArch — Architecture & Interiors is a Chattogram-based practice focused on 
 
 ## Identity and public business details
 - Brand: BariArch; tagline: ARCHITECTURE & INTERIORS.
-- Primary: deep forest green; secondary: warm ivory; accent: muted gold/bronze. Exact approved logo files, fonts and color values are to be supplied/verified before implementation.
+- Primary: deep forest green; secondary: warm ivory; accent: muted gold/bronze. Use the [centralized design tokens](../design/homepage.md#visual-direction-and-tokens). Original logo files remain outstanding.
 - Website: www.bariarch.com; email: info@bariarch.com.
-- Office: +880 1629-403202 and +880 1629-403203 (from saved business-card reference; verify in S1-P1 before publishing).
+- Office: +880 1629-403202 and +880 1629-403203.
 - Address: 4th Floor, 260/267, 2 No. Gate, Cosmopolitan, Bayezid Bostami Road, East Nasirabad, Chattogram.
 - Bangla office address: ৪র্থ তলা, ২৬০/২৬৭, ২ নং গেইট, কসমোপলিটন, বায়েজিদ বোস্তামী রোড, পূর্ব নাসিরাবাদ, চট্টগ্রাম।
 - Office hours are Sunday–Thursday, 9 AM–5 PM, Bangladesh local time.
@@ -26,7 +26,7 @@ BariArch — Architecture & Interiors is a Chattogram-based practice focused on 
 | Renovation & Remodeling | সংস্কার ও পুনর্নির্মাণ | renovation-remodeling |
 | 3D Visualization & Design Consultation | থ্রিডি ভিজ্যুয়ালাইজেশন ও ডিজাইন পরামর্শ | 3d-visualization-design-consultation |
 
-Turnkey is the primary offering. Navigation grouping: **Architecture** (Architectural Design & Planning; 3D Visualization & Design Consultation); **Interiors** (Interior Design & Space Planning; Custom Furniture & Fit-Out; Renovation & Remodeling; 3D Visualization & Design Consultation); **Turnkey Solutions** (Turnkey Design & Execution). Group labels organize navigation; separate category pages are not required initially. 3D visualization appears in BOTH groups but links to the same canonical page in each locale. All six appear exactly once in the homepage services showcase.
+Turnkey is the primary offering. Use identical service grouping in the header and footer. Navigation grouping: **Architecture** (Architectural Design & Planning; 3D Visualization & Design Consultation); **Interiors** (Interior Design & Space Planning; Custom Furniture & Fit-Out; Renovation & Remodeling; 3D Visualization & Design Consultation); **Turnkey Solutions** (Turnkey Design & Execution). Group labels organize navigation; separate category pages are not required initially. 3D visualization appears in BOTH groups but links to the same canonical page in each locale. All six appear exactly once in the homepage services showcase.
 
 ## Proposed information architecture
 English is the default. `/` opens `/en/`. English and Bangla use `/en/` and `/bn/` with shared English slugs. List and index only published translations.
@@ -46,6 +46,9 @@ Logical pages (locale prefix omitted): home /; /services and /services/[slug]; /
 10. Consultation CTA “Let's build your space.”
 11. Expanded multi-tier footer: contact, categorized navigation, oversized brand/architectural artwork, legal/social bottom bar.
 See [design specification](../design/homepage.md).
+
+## Content preparation
+Research local search intent and authoritative sources before drafting each page. Codex prepares original English and Bangla copy, titles, descriptions, relevant internal links and alt text. Review factual claims and translations before publication. See [draft content and media](../content/README.md). Use generated illustrations or documented commercially permitted imagery where appropriate. Only verified client work may appear as completed projects.
 
 ## Functional requirements
 ### Header/footer

@@ -13,7 +13,7 @@ None. Planning baseline drafted; owner review pending.
 ## Scope and tasks
 - [x] Review the documentation baseline, sitemap, locked reference and product scope.
 - [ ] Resolve open questions with the owner.
-- [ ] Confirm six service labels, navigation grouping, company contact information and planned content/assets.
+- [x] Confirm six service labels, navigation grouping, company contact information and planned content/assets.
 - [x] Confirm office hours, service area, CMS-managed social platforms and omission of WhatsApp and Google Maps for now.
 - [x] Record approved locale policy, shared wizard and timing of estimator research.
 - [ ] Record confirmed and unresolved decisions with owner and phase responsible; approve roadmap and phase boundaries.
@@ -33,7 +33,7 @@ Installing dependencies, generating app code, creating paid services.
 
 ## Review and completion record
 - Owner sign-off: Pending.
-- Review evidence: Checked 25 Markdown files, 148 internal links and all 16 phase IDs and statuses against the roadmap. `git diff --check` passed. No application or build scripts exist.
+- Review evidence: Checked 28 Markdown files, 162 internal links and all 16 phase IDs and statuses against the roadmap. `git diff --check` passed. No application or build scripts exist.
 - Remaining issues and decisions are tracked in the [decision log](../../decisions.md).
 - Next phase: Only begin after separate authorization.
 
@@ -43,9 +43,9 @@ Reviewed the [technical plan](../../architecture/technology.md), [CMS model](../
 
 ### Owner review before accepting S1-P1
 
-- **Service navigation.** The image footer places turnkey under Architecture and shows 3D only under Interiors & Execution. The written menu has a Turnkey Solutions group and includes 3D in two groups. Confirm footer mapping and bilingual labels while retaining one detail page per service per language.
+- **Service navigation.** The owner confirmed the documented six bilingual services and the same Architecture, Interiors and Turnkey Solutions groups in both menus. This resolves the mockup discrepancy.
 - **Routing.** English is the default. `/` opens `/en/`. English and Bangla use `/en/` and `/bn/` with shared English slugs. List and index only published translations. Confirm direct visits to missing translations and the translation reviewer. Keep admin and API routes outside public locale redirects. Decide whether Our Process opens the proposed page or the S2-P5 anchor, and defer the estimator route to S2-P6. Confirm the hero work link and statement arrow destination before S2-P2.
-- **Content.** Verify both phone numbers, email, domain and both address versions. Identify who supplies brand files, translations and authorized imagery. Requirements say brand values are needed before implementation, while S1-P4 expects to verify them. Confirm whether brand-independent setup may precede delivery. No separate brand kit or production photos are tracked.
+- **Content.** Business name, tagline, domain, email, phones and both addresses confirmed. Fonts and palette supplied. Review the [concept imagery, demo records and journal drafts](../../content/README.md). Original logo files and verified client and staff content remain outstanding.
 - **Conversions.** Start a Project and Consultation share one adaptive wizard with distinct lead sources. Allow multiple services or “Not sure yet”. Require name and phone, with optional email. No visitor uploads or scheduling at launch. Research and discuss the estimator in S2-P6 before implementation.
 - **Roadmap.** Review the handoffs below. Acceptance of planning and permission to initialize are separate decisions.
 

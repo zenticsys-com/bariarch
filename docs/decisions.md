@@ -14,8 +14,8 @@ Updated 2026-12-30. Record owner decisions here and update relevant phase docs; 
 ## Open / must resolve in appropriate prerequisite phase
 | Topic | Question / decision needed | Owner phase |
 | --- | --- | --- |
-| Assets and brand | Supply approved logo SVGs, exact colors/fonts, authorized project images and three aligned comparison pairs; final service copy | S1-P1/S1-P4 |
-| Site details | Confirm phone numbers, domain, email, English and Bangla addresses, final navigation and published team information | S1-P1 |
+| Assets and brand | Supply original logo SVGs and review font files, generated comparison pairs and imagery | S1-P1/S1-P4 |
+| Site details | Verify actual company history, team and differentiators before publishing | S2-P7 |
 | Locale | Missing translation behavior on direct visits and translation workflow | S1-P1/S1-P2 |
 | Hosting | Verify actual commercial-use eligibility, runtime/adapter compatibility, capacity, cost, backups and production plan; exact provider not chosen | S1-P3/S3-P4 |
 | Versions | Choose compatible framework/CMS/runtime/package manager versions and development setup after verification | S1-P2 |
@@ -25,7 +25,7 @@ Updated 2026-12-30. Record owner decisions here and update relevant phase docs; 
 | Consultation | Confirm CTA wording and confirmation message for shared wizard | S2-P7 |
 | Email | Select free-first permitted sender, verified domain, notification retries and confirmation channel | S1-P3/S2-P6 |
 | Privacy/legal | Approve privacy notice, consent, data retention, legal copy and analytics policy | S1-P1/S2-P6/S3-P4 |
-| SEO | Prioritized keywords, metadata/content ownership; verify business details and actual schema | S3-P2 |
+| SEO | Research keywords and metadata per page, then verify business details and schema | S2-P1 onward, S3-P2 audit |
 | Assets/copy | Replace all illustrative project names/images and sample articles with real authorized content before launch | S2-P4/S2-P8/S3-P4 |
 | Social profiles | Owner supplies public Facebook, Instagram and LinkedIn URLs through the CMS when available | S2-P1 onward |
 
@@ -38,8 +38,8 @@ The [review findings and proposed handoffs](phases/stage-1/phase-1.md#proposed-h
 
 | Additional open decision | Responsible party and timing |
 | --- | --- |
-| Footer grouping versus menu, final bilingual service wording, process page versus anchor and CTA targets | Owner in S1-P1, before navigation work |
-| Whether brand-independent initialization can precede delivery of approved assets, content supplier and translation reviewer | Owner in S1-P1 |
+| Process page versus anchor and CTA targets | Owner in S1-P1, before navigation work |
+| Logo delivery timing and translation reviewer | Owner in S1-P1 |
 | Phase responsible for localized privacy and terms pages, plus content approval | Owner to confirm assignment in S1-P1, proposed S2-P6.1 delivery |
 | Recovery targets and feasible backup plan for both records and files | Owner sets targets, technical review in S1-P3, restore evidence by S3-P4 |
 | Homepage behavior with too few published projects or articles in either language | Owner before S2-P4 and S2-P8 |
@@ -49,10 +49,16 @@ The [review findings and proposed handoffs](phases/stage-1/phase-1.md#proposed-h
 - Approved English default, locale prefixes, shared English slugs and published translations only. Apply in S1-P2/S1-P3.
 - Approved the shared wizard described above for S2-P7, retaining separate lead sources in S2-P6.1.
 - Deferred estimator selection to [S2-P6](phases/stage-2/phase-6.md). Research current Bangladeshi offerings and discuss BariArch’s approach with the owner before implementation. No quote-only fallback or prices approved.
-- Service grouping and public details remain under review. No phase acceptance or implementation authorization.
+- Service grouping and public details were pending at this point. No phase acceptance or implementation authorization.
 
 ### 2026-12-30 • S1-P1 additional contact details approved
 
 - Show office hours Sunday–Thursday, 9 AM–5 PM Bangladesh time. Omit WhatsApp and Google Maps for now.
 - S2-P1 footer links for Facebook, Instagram and LinkedIn are individually configurable in the CMS. Actual profile URLs remain pending.
 - S2-P7 contact and inquiry content and S3-P2 local SEO should reflect the Chattogram base and availability for projects throughout Bangladesh on a project-by-project basis.
+
+### 2026-12-30 • S1-P1 navigation, identity and content
+
+- Owner confirmed all six bilingual service labels and the same three groups in header and footer. This supersedes the illustrative footer grouping. Company links stay separate.
+- Owner confirmed the company name, tagline, domain, email, both office numbers and both address versions in the requirements. Use the seven supplied colors and two fonts as centralized design tokens with AA contrast.
+- Codex researches and drafts bilingual SEO content in each owning phase. Generated or appropriately licensed illustrations are allowed. Use editable, deletable demonstration content for projects, history, team and differentiators in development. Replace or remove before public release.

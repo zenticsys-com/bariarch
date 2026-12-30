@@ -22,6 +22,9 @@ Site/company/contact (phones, address, email, public logo, office hours, service
 
 For S2-P1, give staff one optional profile URL field each for Facebook, Instagram and LinkedIn in the contact global. Validate each nonempty URL against the corresponding platform. Share URLs across locales and omit the corresponding footer link when cleared. Use the same office hours in the footer and on the contact page, formatted for each language.
 
+## Development examples
+Use the [bilingual sample records](../content/README.md) in S2-P4 and S2-P7. Keep them clearly marked as examples, unpublished and excluded from production, APIs for visitors, search and structured data. Authorized staff can edit, replace or delete each item without changing code. Never recreate deleted samples automatically. Check featured references, shared media and empty states after deletion. Require verified replacement facts and media before publication.
+
 ## Lead schema and workflow
 - Source enum: start_project, project_estimate, consultation. ID/submittedAt, current status (New, Contacted, Follow-up, Converted, Closed / Lost); service selections, property type/location/size, scope and design requirements, budget/timeline, contact name/phone/email as needed, consent/notice version where agreed, optional protected attachment references, estimator inputs/output if applicable.
 - Staff-only assignment and internal notes (with author/time when implemented). Separate public submission DTO from internal fields to prevent unauthorized writes to status, notes, owner or assignments. Normalize/validate inputs, and collect only the necessary data.

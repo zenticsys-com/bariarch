@@ -14,6 +14,8 @@
 
 ## Product and design constraints
 - The reference image at docs/design/references/homepage-approved.png is the approved concept, not a production image or a literal pixel-perfect responsive spec. Use the companion requirements and design document.
+- Define the [approved palette and bilingual fonts](docs/design/homepage.md#visual-direction-and-tokens) once as centralized design tokens in S1-P4. Use semantic tokens in components, never hardcode component colors. Test WCAG 2.2 AA contrast in both languages across states.
+- Before writing website content, research local search intent and factual sources. Draft original SEO-ready English and Bangla copy and localized metadata in each owning phase. Preserve sources for owner review.
 - Maintain original BariArch visual identity; no exact copies of unrelated brands' sites. Use approved company logo and real, authorized photos before launch. Do not claim placeholder project photos, article titles or mockup figures as real work.
 - Six official services; turnkey prominently positioned. One canonical service page per service per language; category navigation may repeat links.
 - English and Bangla, accessible controls, useful metadata, mobile-first performance and server-renderable indexable content are cross-cutting requirements from the start.
