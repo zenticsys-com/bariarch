@@ -1,5 +1,5 @@
 # BariArch development roadmap
-Status date: 2026-12-30. Owner-approved visual direction; S1-P1 accepted. S1-P2 authorized. Each stage restarts phase numbering. Reference phases by S1-P1, S2-P3, etc.; sub-phases use S2-P3.1. Work on one authorized phase or sub-phase at a time, with owner review at its boundary.
+Status date: 2026-12-30. Owner-approved visual direction; S1-P1 accepted. S1-P2 ready for review. Each stage restarts phase numbering. Reference phases by S1-P1, S2-P3, etc.; sub-phases use S2-P3.1. Work on one authorized phase or sub-phase at a time, with owner review at its boundary.
 
 ## Phase status definitions
 NOT STARTED → IN PROGRESS → READY FOR REVIEW → ACCEPTED. BLOCKED when prerequisite/decision is missing. Update status only with evidence; accepted means owner approval. Before implementation, review [AGENTS.md](../../AGENTS.md) and [decisions](../decisions.md).
@@ -9,7 +9,7 @@ NOT STARTED → IN PROGRESS → READY FOR REVIEW → ACCEPTED. BLOCKED when prer
 | Phase | Scope | Status |
 | --- | --- | --- |
 | [S1-P1 — Phase 1](stage-1/phase-1.md) | Project Documentation & Review | ACCEPTED |
-| [S1-P2 — Phase 2](stage-1/phase-2.md) | Project Initialization | NOT STARTED |
+| [S1-P2 — Phase 2](stage-1/phase-2.md) | Project Initialization | READY FOR REVIEW |
 | [S1-P3 — Phase 3](stage-1/phase-3.md) | Infrastructure & CMS Foundation | NOT STARTED |
 | [S1-P4 — Phase 4](stage-1/phase-4.md) | Design System | NOT STARTED |
 

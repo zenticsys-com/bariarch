@@ -16,9 +16,8 @@ Updated 2026-12-30. Record owner decisions here and update relevant phase docs; 
 | --- | --- | --- |
 | Assets and brand | Review font files, generated comparison pairs and imagery | S1-P4 |
 | Site details | Verify actual company history, team and differentiators before publishing | S2-P7 |
-| Locale | Missing translation behavior on direct visits and translation workflow | S1-P2/S1-P3 |
+| Locale | Missing translation behavior on direct visits and translation workflow | S1-P3 |
 | Hosting | Verify actual commercial-use eligibility, runtime/adapter compatibility, capacity, cost, backups and production plan; exact provider not chosen | S1-P3/S3-P4 |
-| Versions | Choose compatible framework/CMS/runtime/package manager versions and development setup after verification | S1-P2 |
 | CMS roles | Staff/admin/editor/lead access roles, review workflow, permissions and notifications | S1-P3 |
 | Estimates | Research current Bangladeshi estimators and discuss with owner before any implementation. Agree model, inputs, contact timing, lead creation and applicable pricing rules | S2-P6 |
 | Inquiry wizard | Confirm service-specific questions, validation and consent | S2-P7 |
@@ -66,3 +65,7 @@ The [review findings and proposed handoffs](phases/stage-1/phase-1.md#proposed-h
 ### 2026-12-30 • S1-P1 closeout
 
 The owner reviewed the requirements and authorized S1-P2 once planning was complete. Remaining decisions are assigned above. Verified the three vector originals in `docs/design/assets/logos/`. Preserve them. The ivory export uses #F5F2EB and the UI token uses #F7F4EC. Review production fill, accessible naming and small-size tagline legibility in S1-P4.
+
+### 2026-12-30 • S1-P2 initialization for review
+
+Selected Node 24.24.0 LTS and pnpm 10.34.10 for the verified dependency set. Details are in the [technical plan](architecture/technology.md#s1-p2-local-foundation). The owner-approved URL policy is scaffolded with temporary empty pages. No CI workflow, hosting, infrastructure, credentials or CMS access enabled. Owner review and separate S1-P3 authorization remain pending.
