@@ -1,0 +1,8 @@
+# Remove these once the upstream dependency trees select patched releases.
+overrides:
+  'dompurify@3.4.17': 3.5.2
+  'minimatch@10.2.6': 11.0.31
+
+# Use the platform binary provided by esbuild's optional dependencies.
+ignoredBuiltDependencies:
+  - esbuild
