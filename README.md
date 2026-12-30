@@ -2,14 +2,14 @@
 
 Documentation-first project for the BariArch public website and content management system.
 
-**Status (2026-12-30):** Homepage visual direction approved by the owner. Planning baseline prepared for review; application implementation has not begun.
+**Status (2026-12-30):** Homepage visual direction approved by the owner. Planning reviewed and S1-P2 authorized.
 
 ## Start here
 
 1. Read [AGENTS.md](AGENTS.md) before asking Codex to implement anything.
 2. Read the [project requirements](docs/requirements/project-requirements.md), [approved homepage design specification](docs/design/homepage.md), and [technology and infrastructure plan](docs/architecture/technology.md).
 3. Review the [roadmap](docs/phases/README.md) and [decision log](docs/decisions.md).
-4. Begin with **Stage 1, Phase 1 (S1-P1)**: owner review and confirmation of outstanding requirements. Do not initialize or build the entire application at once.
+4. Work only on the phase authorized by the owner.
 
 ## Approved direction
 

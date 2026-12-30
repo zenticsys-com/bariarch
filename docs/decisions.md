@@ -14,9 +14,9 @@ Updated 2026-12-30. Record owner decisions here and update relevant phase docs; 
 ## Open / must resolve in appropriate prerequisite phase
 | Topic | Question / decision needed | Owner phase |
 | --- | --- | --- |
-| Assets and brand | Supply original logo SVGs and review font files, generated comparison pairs and imagery | S1-P1/S1-P4 |
+| Assets and brand | Review font files, generated comparison pairs and imagery | S1-P4 |
 | Site details | Verify actual company history, team and differentiators before publishing | S2-P7 |
-| Locale | Missing translation behavior on direct visits and translation workflow | S1-P1/S1-P2 |
+| Locale | Missing translation behavior on direct visits and translation workflow | S1-P2/S1-P3 |
 | Hosting | Verify actual commercial-use eligibility, runtime/adapter compatibility, capacity, cost, backups and production plan; exact provider not chosen | S1-P3/S3-P4 |
 | Versions | Choose compatible framework/CMS/runtime/package manager versions and development setup after verification | S1-P2 |
 | CMS roles | Staff/admin/editor/lead access roles, review workflow, permissions and notifications | S1-P3 |
@@ -24,7 +24,7 @@ Updated 2026-12-30. Record owner decisions here and update relevant phase docs; 
 | Inquiry wizard | Confirm service-specific questions, validation and consent | S2-P7 |
 | Consultation | Confirm CTA wording and confirmation message for shared wizard | S2-P7 |
 | Email | Select free-first permitted sender, verified domain, notification retries and confirmation channel | S1-P3/S2-P6 |
-| Privacy/legal | Approve privacy notice, consent, data retention, legal copy and analytics policy | S1-P1/S2-P6/S3-P4 |
+| Privacy/legal | Approve privacy notice, consent, data retention, legal copy and analytics policy | S2-P6/S3-P4 |
 | SEO | Research keywords and metadata per page, then verify business details and schema | S2-P1 onward, S3-P2 audit |
 | Assets/copy | Replace all illustrative project names/images and sample articles with real authorized content before launch | S2-P4/S2-P8/S3-P4 |
 | Social profiles | Owner supplies public Facebook, Instagram and LinkedIn URLs through the CMS when available | S2-P1 onward |
@@ -38,9 +38,9 @@ The [review findings and proposed handoffs](phases/stage-1/phase-1.md#proposed-h
 
 | Additional open decision | Responsible party and timing |
 | --- | --- |
-| Process page versus anchor and CTA targets | Owner in S1-P1, before navigation work |
-| Logo delivery timing and translation reviewer | Owner in S1-P1 |
-| Phase responsible for localized privacy and terms pages, plus content approval | Owner to confirm assignment in S1-P1, proposed S2-P6.1 delivery |
+| Process page versus anchor and CTA targets | Owner before S2-P1 |
+| Translation reviewer | Owner before S2-P1 |
+| Phase responsible for localized privacy and terms pages, plus content approval | Owner before S2-P6, proposed S2-P6.1 delivery |
 | Recovery targets and feasible backup plan for both records and files | Owner sets targets, technical review in S1-P3, restore evidence by S3-P4 |
 | Homepage behavior with too few published projects or articles in either language | Owner before S2-P4 and S2-P8 |
 
@@ -62,3 +62,7 @@ The [review findings and proposed handoffs](phases/stage-1/phase-1.md#proposed-h
 - Owner confirmed all six bilingual service labels and the same three groups in header and footer. This supersedes the illustrative footer grouping. Company links stay separate.
 - Owner confirmed the company name, tagline, domain, email, both office numbers and both address versions in the requirements. Use the seven supplied colors and two fonts as centralized design tokens with AA contrast.
 - Codex researches and drafts bilingual SEO content in each owning phase. Generated or appropriately licensed illustrations are allowed. Use editable, deletable demonstration content for projects, history, team and differentiators in development. Replace or remove before public release.
+
+### 2026-12-30 • S1-P1 closeout
+
+The owner reviewed the requirements and authorized S1-P2 once planning was complete. Remaining decisions are assigned above. Verified the three vector originals in `docs/design/assets/logos/`. Preserve them. The ivory export uses #F5F2EB and the UI token uses #F7F4EC. Review production fill, accessible naming and small-size tagline legibility in S1-P4.

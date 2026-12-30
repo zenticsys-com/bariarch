@@ -27,5 +27,5 @@
 - Protect admin endpoints and lead records, validate on server, handle spam and failures, and isolate inquiry uploads from public portfolio media. No customer PII in analytics or notification logs.
 - No made-up prices, case studies, reviews, guarantees, warranties, or company statistics. Business estimator rules and published claims require owner sign-off.
 
-## Initial status
-S1-P1 planning baseline is drafted and ready for owner review. All implementation is NOT STARTED. Do not initialize Next.js or install dependencies until the owner authorizes S1-P2.
+## Phase authorization
+S1-P1 accepted after owner review. S1-P2 authorized. Check the roadmap and wait for separate approval before starting S1-P3.
