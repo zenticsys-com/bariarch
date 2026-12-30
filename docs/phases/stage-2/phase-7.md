@@ -11,8 +11,8 @@ Deliver only this phase's scope as a reviewable increment. See [roadmap](../READ
 S2-P6.1 lead foundation; approved adaptive questions, contact/copy and privacy rules.
 
 ## Scope and tasks
-- [ ] Sub-phase 7.1: adaptive multi-step Start a Project wizard, service selections, property/requirements/budget/timeline/contact, progress and feedback; optional protected file upload only if approved.
-- [ ] Sub-phase 7.2: About page, standalone Why BariArch section and verified team members, CMS content, consultation CTA and contact page/short form or wizard routing as approved.
+- [ ] Sub-phase 7.1: adaptive multi-step Start a Project wizard, service selections, property/requirements/budget/timeline/contact, progress and feedback; require name and phone, allow optional email, exclude file uploads and scheduling.
+- [ ] Sub-phase 7.2: About page, standalone Why BariArch section and verified team members, CMS content, contact page and consultation CTA opening the shared wizard.
 - [ ] Reuse shared lead intake from S2-P6 with source start_project or consultation; confirmed notification and customer confirmation policy.
 
 ## Out of scope
@@ -24,7 +24,7 @@ Customer accounts, booking calendar or paid scheduling without approval, full CR
 - [ ] Staff can filter by source/status; privacy, consent and file access requirements met.
 
 ## Testing / verification
-- [ ] Every service branch (including unsure), multi-select, back/next, invalid/long inputs, mobile/keyboard, duplicate/failed submit, protected files (if allowed), email and staff permissions.
+- [ ] Every service branch (including unsure), multi-select, back/next, invalid/long inputs, mobile/keyboard, duplicate/failed submit, source preserved across steps, required phone and optional email, email and staff permissions.
 
 ## Review and completion record
 - Owner sign-off: Pending.

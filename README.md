@@ -17,7 +17,7 @@ Documentation-first project for the BariArch public website and content manageme
 - Next.js App Router + TypeScript + Tailwind CSS, with Payload CMS.
 - MongoDB Atlas for structured content; Cloudflare R2 for media.
 - Free-first, commercially eligible infrastructure; hosting provider and deployment compatibility still to be verified. Portable to DigitalOcean later.
-- English and Bangla content; locale defaults and URL strategy require confirmation.
+- English is the default. `/` opens `/en/`. English and Bangla use `/en/` and `/bn/` with shared English slugs. List and index only published translations.
 - Lead submissions through Payload CMS, with email notifications; no customer signup or payment in the initial release.
 
 ## Local workflow

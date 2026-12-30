@@ -39,3 +39,7 @@ Browser -> Cloudflare DNS/CDN -> Next.js public routes + Payload admin/API -> Mo
 
 ## Data and security requirements
 Admin uses authentication and least privilege. Secure session/cookie/CSRF protections according to Payload and deployment docs. Validate fields/request size on the server, rate-limit and add spam mitigation. No public lead reads. Separate public portfolio media from optional private customer attachments with controlled access. Never serve private upload via public bucket/custom domain. Restrict MIME/type/size, scan or safely isolate files as feasible; avoid leaking customer PII into logs, analytics, Git or email. Document retention/deletion policy, backups, restores and incident procedures before launch. Legal text and final policy require owner review.
+
+## S1-P1 recovery risk
+
+[Atlas Free limitations](https://www.mongodb.com/docs/atlas/reference/free-shared-limitations/) describe managed backups as a private preview. Do not assume availability for this project. In S1-P3 verify actual eligibility and identify a recovery option within approved costs. Include protected copies of lead records, media objects and their database references. Before launch, test an isolated restore, verify permissions and record recovery time and data loss against owner-approved targets.

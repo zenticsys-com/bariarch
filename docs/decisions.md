@@ -8,24 +8,51 @@ Updated 2026-12-30. Record owner decisions here and update relevant phase docs; 
 - Next.js + Payload CMS, MongoDB Atlas, Cloudflare R2, free-first infrastructure, future hosting portability to DigitalOcean.
 - Use a documentation-first staged build: stage-local phase numbering; unique Sx-Py references; each phase delivered/verified independently, stop for owner review.
 - Start a Project primary conversion; project estimate simplified; leads available in Payload admin, notification to info@bariarch.com. Discussed lead statuses and staff assignments/internal notes; detailed schema and workflow to be approved before implementation.
-- English and Bangla support; no initial user account/payments.
+- English is the default. `/` opens `/en/`. English and Bangla use `/en/` and `/bn/` with shared English slugs. List and index only published translations.
+- Start a Project and Consultation share one adaptive wizard with distinct lead sources. Allow multiple services or “Not sure yet”. Require name and phone, with optional email. No visitor uploads or scheduling at launch. No customer accounts or payments.
 
 ## Open / must resolve in appropriate prerequisite phase
 | Topic | Question / decision needed | Owner phase |
 | --- | --- | --- |
-| Assets and brand | Supply approved logo SVGs, exact colors/fonts, authorized project images and three aligned comparison pairs; final service copy and social links | S1-P1/S1-P4 |
-| Site details | Confirm both office phone numbers and English address spelling, office hours if desired, final navigation, published team information | S1-P1 |
-| Locale | Default language, locale URL paths, slug/fallback strategy and translation workflow | S1-P1/S1-P2 |
+| Assets and brand | Supply approved logo SVGs, exact colors/fonts, authorized project images and three aligned comparison pairs; final service copy | S1-P1/S1-P4 |
+| Site details | Confirm phone numbers, domain, email, English and Bangla addresses, final navigation and published team information | S1-P1 |
+| Locale | Missing translation behavior on direct visits and translation workflow | S1-P1/S1-P2 |
 | Hosting | Verify actual commercial-use eligibility, runtime/adapter compatibility, capacity, cost, backups and production plan; exact provider not chosen | S1-P3/S3-P4 |
 | Versions | Choose compatible framework/CMS/runtime/package manager versions and development setup after verification | S1-P2 |
 | CMS roles | Staff/admin/editor/lead access roles, review workflow, permissions and notifications | S1-P3 |
-| Estimates | Is estimator instant range or quotation request? Approve types, units, BDT pricing bands, finishes, logic, contact requirements, disclaimer and inquiry fallback | S1-P1/S2-P6 |
-| Inquiry wizard | Confirm adaptive questions by service, multi-select, required contact fields, optional attachment types/limits and consent | S1-P1/S2-P7 |
-| Consultation | Confirm direct inquiry vs short form vs scheduling (no scheduling by default), routing and confirmation | S1-P1/S2-P7 |
+| Estimates | Research current Bangladeshi estimators and discuss with owner before any implementation. Agree model, inputs, contact timing, lead creation and applicable pricing rules | S2-P6 |
+| Inquiry wizard | Confirm service-specific questions, validation and consent | S2-P7 |
+| Consultation | Confirm CTA wording and confirmation message for shared wizard | S2-P7 |
 | Email | Select free-first permitted sender, verified domain, notification retries and confirmation channel | S1-P3/S2-P6 |
-| Privacy/legal | Approve privacy notice, consent, data retention, optional private uploads, legal copy and analytics policy | S1-P1/S2-P6/S3-P4 |
-| SEO | Prioritized keywords, service areas, metadata/content ownership; verify business details and actual schema | S3-P2 |
+| Privacy/legal | Approve privacy notice, consent, data retention, legal copy and analytics policy | S1-P1/S2-P6/S3-P4 |
+| SEO | Prioritized keywords, metadata/content ownership; verify business details and actual schema | S3-P2 |
 | Assets/copy | Replace all illustrative project names/images and sample articles with real authorized content before launch | S2-P4/S2-P8/S3-P4 |
+| Social profiles | Owner supplies public Facebook, Instagram and LinkedIn URLs through the CMS when available | S2-P1 onward |
 
 ## Decision change record
 For each change record date, issue, options, agreed decision, impact on scope/phases and owner approval. Do not silently revise locked design or publish unapproved price/claim.
+
+### 2026-12-30 • S1-P1 documentation review
+
+The [review findings and proposed handoffs](phases/stage-1/phase-1.md#proposed-handoffs-for-owner-review) record discrepancies and proposed resolutions. The follow-up below records decisions since that review. The owner decides business scope, brand, publication, access, costs and launch. The implementation team verifies feasibility and records evidence in the applicable phase above.
+
+| Additional open decision | Responsible party and timing |
+| --- | --- |
+| Footer grouping versus menu, final bilingual service wording, process page versus anchor and CTA targets | Owner in S1-P1, before navigation work |
+| Whether brand-independent initialization can precede delivery of approved assets, content supplier and translation reviewer | Owner in S1-P1 |
+| Phase responsible for localized privacy and terms pages, plus content approval | Owner to confirm assignment in S1-P1, proposed S2-P6.1 delivery |
+| Recovery targets and feasible backup plan for both records and files | Owner sets targets, technical review in S1-P3, restore evidence by S3-P4 |
+| Homepage behavior with too few published projects or articles in either language | Owner before S2-P4 and S2-P8 |
+
+### 2026-12-30 • S1-P1 owner follow-up
+
+- Approved English default, locale prefixes, shared English slugs and published translations only. Apply in S1-P2/S1-P3.
+- Approved the shared wizard described above for S2-P7, retaining separate lead sources in S2-P6.1.
+- Deferred estimator selection to [S2-P6](phases/stage-2/phase-6.md). Research current Bangladeshi offerings and discuss BariArch’s approach with the owner before implementation. No quote-only fallback or prices approved.
+- Service grouping and public details remain under review. No phase acceptance or implementation authorization.
+
+### 2026-12-30 • S1-P1 additional contact details approved
+
+- Show office hours Sunday–Thursday, 9 AM–5 PM Bangladesh time. Omit WhatsApp and Google Maps for now.
+- S2-P1 footer links for Facebook, Instagram and LinkedIn are individually configurable in the CMS. Actual profile URLs remain pending.
+- S2-P7 contact and inquiry content and S3-P2 local SEO should reflect the Chattogram base and availability for projects throughout Bangladesh on a project-by-project basis.
